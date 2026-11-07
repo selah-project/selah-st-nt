@@ -1,0 +1,254 @@
+{:lang :st,
+ :book :1-timothy,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πιστὸς" "a nepahetseng"]
+   ["ὁ" "[art.]"]
+   ["λόγος·" "lentswe"]
+   ["εἴ" "haeba"]
+   ["τις" "mang kapa mang"]
+   ["ἐπισκοπῆς" "ya bokamoso"]
+   ["ὀρέγεται," "o ikhahlela"]
+   ["καλοῦ" "la botle"]
+   ["ἔργου" "mosebetsing"]
+   ["ἐπιθυμεῖ." "o batla ka pelo yohle"]],
+  2
+  [["δεῖ" "ho a hloka"]
+   ["οὖν" "ka jwale"]
+   ["τὸν" "[art.]"]
+   ["ἐπίσκοπον" "mohlokomeli"]
+   ["ἀνεπίλημπτον" "ya nang le sebaka"]
+   ["εἶναι," "ho ba"]
+   ["μιᾶς" "ea"]
+   ["γυναικὸς" "mosadi"]
+   ["ἄνδρα," "monna"]
+   ["νηφάλιον," "a iphabolotseng"]
+   ["σώφρονα," "a nang le tlhalo e lokileng"]
+   ["κόσμιον," "a hloekileng meralo"]
+   ["φιλόξενον," "a ratang baeti"]
+   ["διδακτικόν," "ea ruta"]],
+  3
+  [["μὴ" "eseng"]
+   ["πάροινον," "noi ya jalale"]
+   ["μὴ" "eseng"]
+   ["πλήκτην," "mohloma"]
+   ["ἀλλὰ" "mme ho fapana"]
+   ["ἐπιεικῆ," "a bobeletsehang"]
+   ["ἄμαχον," "a sa lwang"]
+   ["ἀφιλάργυρον," "ea sa ratang mabenkele"]],
+  4
+  [["τοῦ" "[art.]"]
+   ["ἰδίου" "ya hae"]
+   ["οἴκου" "ntlong"]
+   ["καλῶς" "hantle"]
+   ["προϊστάμενον," "a bulehileng pele"]
+   ["τέκνα" "bana"]
+   ["ἔχοντα" "a nang le"]
+   ["ἐν" "ka"]
+   ["ὑποταγῇ" "taung"]
+   ["μετὰ" "ka"]
+   ["πάσης" "yohle"]
+   ["σεμνότητος·" "ya tlotlo"]],
+  5
+  [["εἰ" "haeba"]
+   ["δέ" "empa"]
+   ["τις" "mang kapa mang"]
+   ["τοῦ" "[art.]"]
+   ["ἰδίου" "ya hae"]
+   ["οἴκου" "ntlong"]
+   ["προστῆναι" "ho etella pele"]
+   ["οὐκ" "ha a"]
+   ["οἶδεν," "a tseba"]
+   ["πῶς" "kamoo"]
+   ["ἐκκλησίας" "bakeng sa kereke"]
+   ["θεοῦ" "ya Molimo"]
+   ["ἐπιμελήσεται;" "o tla hlokomela"]],
+  6
+  [["μὴ" "eseng"]
+   ["νεόφυτον," "motse o mofsa"]
+   ["ἵνα" "hore"]
+   ["μὴ" "eseng"]
+   ["τυφωθεὶς" "a hlodileng"]
+   ["εἰς" "ho"]
+   ["κρίμα" "kahlolo"]
+   ["ἐμπέσῃ" "a one"]
+   ["τοῦ" "[art.]"]
+   ["διαβόλου." "ya Diabole"]],
+  7
+  [["δεῖ" "ho a hloka"]
+   ["δὲ" "hape"]
+   ["καὶ" "le"]
+   ["μαρτυρίαν" "bopaki"]
+   ["καλὴν" "bo botle"]
+   ["ἔχειν" "ho ba le"]
+   ["ἀπὸ" "ho tswa"]
+   ["τῶν" "[art.]"]
+   ["ἔξωθεν," "ka ntle"]
+   ["ἵνα" "hore"]
+   ["μὴ" "eseng"]
+   ["εἰς" "ho"]
+   ["ὀνειδισμὸν" "tlotlo e mpe"]
+   ["ἐμπέσῃ" "a one"]
+   ["καὶ" "le"]
+   ["παγίδα" "thapo"]
+   ["τοῦ" "[art.]"]
+   ["διαβόλου." "ya Diabole"]],
+  8
+  [["διακόνους" "babenkedi"]
+   ["ὡσαύτως" "ka tsela e tshwanang"]
+   ["σεμνούς," "ba tlotlegang"]
+   ["μὴ" "eseng"]
+   ["διλόγους," "ba buang dilo tse peli"]
+   ["μὴ" "eseng"]
+   ["οἴνῳ" "jwale"]
+   ["πολλῷ" "boholo"]
+   ["προσέχοντας," "ba nang le tieho"]
+   ["μὴ" "eseng"]
+   ["αἰσχροκερδεῖς," "ba ratang khoebu e mpe"]],
+  9
+  [["ἔχοντας" "ba nang le"]
+   ["τὸ" "[art.]"]
+   ["μυστήριον" "sephiri"]
+   ["τῆς" "[art.]"]
+   ["πίστεως" "tumelo"]
+   ["ἐν" "ka"]
+   ["καθαρᾷ" "hloekileng"]
+   ["συνειδήσει." "masete a bolumo"]],
+  10
+  [["καὶ" "le"]
+   ["οὗτοι" "ba"]
+   ["δὲ" "empa"]
+   ["δοκιμαζέσθωσαν" "ba hlahlojwe"]
+   ["πρῶτον," "hoba pele"]
+   ["εἶτα" "ka mora moo"]
+   ["διακονείτωσαν" "ba dire"]
+   ["ἀνέγκλητοι" "ba nang le boitlamo"]
+   ["ὄντες." "ba le"]],
+  11
+  [["γυναῖκας" "basadi"]
+   ["ὡσαύτως" "ka tsela e tshwanang"]
+   ["σεμνάς," "ba tlotlegang"]
+   ["μὴ" "eseng"]
+   ["διαβόλους," "ba belaetsang"]
+   ["νηφαλίους," "ba iphabolotseng"]
+   ["πιστὰς" "a nepahetseng"]
+   ["ἐν" "ka"]
+   ["πᾶσιν." "dithong tsohle"]],
+  12
+  [["διάκονοι" "babenkedi"]
+   ["ἔστωσαν" "ba be"]
+   ["μιᾶς" "ea"]
+   ["γυναικὸς" "mosadi"]
+   ["ἄνδρες," "banna"]
+   ["τέκνων" "bana"]
+   ["καλῶς" "hantle"]
+   ["προϊστάμενοι" "ba bulehileng pele"]
+   ["καὶ" "le"]
+   ["τῶν" "[art.]"]
+   ["ἰδίων" "ya bona"]
+   ["οἴκων·" "matlong"]],
+  13
+  [["οἱ" "[art.]"]
+   ["γὰρ" "hobane"]
+   ["καλῶς" "hantle"]
+   ["διακονήσαντες" "ba sebeletse"]
+   ["βαθμὸν" "mothato"]
+   ["ἑαυτοῖς" "ho bona"]
+   ["καλὸν" "motle"]
+   ["περιποιοῦνται" "ba ikhethela"]
+   ["καὶ" "mme"]
+   ["πολλὴν" "e megolo"]
+   ["παρρησίαν" "kgolohedi"]
+   ["ἐν" "ho"]
+   ["πίστει" "tumelo"]
+   ["τῇ" "[art.]"]
+   ["ἐν" "ho"]
+   ["Χριστῷ" "Kreste"]
+   ["Ἰησοῦ." "Jesu"]],
+  14
+  [["Ταῦτά" "Dintho tsena"]
+   ["σοι" "ho wena"]
+   ["γράφω," "ke ngola"]
+   ["ἐλπίζων" "ka tshepa"]
+   ["ἐλθεῖν" "ho tla"]
+   ["πρὸς" "ho"]
+   ["σὲ" "wena"]
+   ["τάχιον·" "kapele haholo"]],
+  15
+  [["ἐὰν" "ha"]
+   ["δὲ" "empa"]
+   ["βραδύνω," "ke dieha"]
+   ["ἵνα" "hore"]
+   ["εἰδῇς" "o tsebe"]
+   ["πῶς" "kamoo"]
+   ["δεῖ" "ho a hlokahala"]
+   ["ἐν" "ho"]
+   ["οἴκῳ" "ntleng"]
+   ["θεοῦ" "wa Molimo"]
+   ["ἀναστρέφεσθαι," "ho itshware"]
+   ["ἥτις" "e"]
+   ["ἐστὶν" "ke"]
+   ["ἐκκλησία" "kereke"]
+   ["θεοῦ" "ya Molimo"]
+   ["ζῶντος," "e phelang"]
+   ["στῦλος" "pilara"]
+   ["καὶ" "mme"]
+   ["ἑδραίωμα" "motheo"]
+   ["τῆς" "[art.]"]
+   ["ἀληθείας." "ya 'nete"]],
+  16
+  [["καὶ" "mme"]
+   ["ὁμολογουμένως" "ho dumelelwa"]
+   ["μέγα" "kgolo"]
+   ["ἐστὶν" "ke"]
+   ["τὸ" "[art.]"]
+   ["τῆς" "[art.]"]
+   ["εὐσεβείας" "tumelo ya 'nete"]
+   ["μυστήριον·" "sephiri"]
+   ["ὃς" "ya"]
+   ["ἐφανερώθη" "a bonahala"]
+   ["ἐν" "ho"]
+   ["σαρκί," "mmele"]
+   ["ἐδικαιώθη" "a loka"]
+   ["ἐν" "ho"]
+   ["πνεύματι," "Moya"]
+   ["ὤφθη" "a bonwa"]
+   ["ἀγγέλοις," "baangelosi"]
+   ["ἐκηρύχθη" "a phatlalatswa"]
+   ["ἐν" "ho"]
+   ["ἔθνεσιν," "lichaba"]
+   ["ἐπιστεύθη" "a lumelwa"]
+   ["ἐν" "ho"]
+   ["κόσμῳ," "lefatshe"]
+   ["ἀνελήμφθη" "a nkoa hodimo"]
+   ["ἐν" "ho"]
+   ["δόξῃ." "tlotla"]]}}

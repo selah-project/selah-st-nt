@@ -1,0 +1,239 @@
+{:lang :st,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "ha"]
+   ["ταῖς" "[art.]"]
+   ["γλώσσαις" "dipuo"]
+   ["τῶν" "[art.]"]
+   ["ἀνθρώπων" "batho"]
+   ["λαλῶ" "ke a bua"]
+   ["καὶ" "mme"]
+   ["τῶν" "[art.]"]
+   ["ἀγγέλων," "mangeloi"]
+   ["ἀγάπην" "lerato"]
+   ["δὲ" "empa"]
+   ["μὴ" "ha"]
+   ["ἔχω," "ke na le"]
+   ["γέγονα" "ke fetohile"]
+   ["χαλκὸς" "tshipi"]
+   ["ἠχῶν" "ea thollang"]
+   ["ἢ" "kapa"]
+   ["κύμβαλον" "seshepu"]
+   ["ἀλαλάζον." "se thollang"]],
+  2
+  [["καὶ" "mme"]
+   ["ἐὰν" "ha"]
+   ["ἔχω" "ke na le"]
+   ["προφητείαν" "boporofeta"]
+   ["καὶ" "mme"]
+   ["εἰδῶ" "ke tseba"]
+   ["τὰ" "[art.]"]
+   ["μυστήρια" "diphirimane"]
+   ["πάντα" "tsohle"]
+   ["καὶ" "mme"]
+   ["πᾶσαν" "eohle"]
+   ["τὴν" "[art.]"]
+   ["γνῶσιν," "tsebo"]
+   ["καὶ" "mme"]
+   ["ἐὰν" "ha"]
+   ["ἔχω" "ke na le"]
+   ["πᾶσαν" "eohle"]
+   ["τὴν" "[art.]"]
+   ["πίστιν" "tumelo"]
+   ["ὥστε" "hore"]
+   ["ὄρη" "dithaba"]
+   ["μεθιστάναι," "li fetohe"]
+   ["ἀγάπην" "lerato"]
+   ["δὲ" "empa"]
+   ["μὴ" "ha"]
+   ["ἔχω," "ke na le"]
+   ["οὐθέν" "ha letho"]
+   ["εἰμι." "ke"]],
+  3
+  [["καὶ" "mme"]
+   ["ἐὰν" "ha"]
+   ["ψωμίσω" "ke fepa"]
+   ["πάντα" "tsohle"]
+   ["τὰ" "[art.]"]
+   ["ὑπάρχοντά" "di teng"]
+   ["μου," "a ka"]
+   ["καὶ" "mme"]
+   ["ἐὰν" "ha"]
+   ["παραδῶ" "ke nehetse"]
+   ["τὸ" "[art.]"]
+   ["σῶμά" "mmele"]
+   ["μου" "a ka"]
+   ["ἵνα" "hore"]
+   ["καυθήσομαι," "ke tla chesa"]
+   ["ἀγάπην" "lerato"]
+   ["δὲ" "empa"]
+   ["μὴ" "ha"]
+   ["ἔχω," "ke na le"]
+   ["οὐθὲν" "ha se letho"]
+   ["ὠφελοῦμαι." "ke so monye"]],
+  4
+  [["ἡ" "[art.]"]
+   ["ἀγάπη" "lerato"]
+   ["μακροθυμεῖ," "le le baleketseng"]
+   ["χρηστεύεται" "le molemo"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη," "lerato"]
+   ["οὐ" "ha"]
+   ["ζηλοῖ," "le khopisa"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη" "lerato"]
+   ["οὐ" "ha"]
+   ["περπερεύεται," "le ikakasa"]
+   ["οὐ" "ha"]
+   ["φυσιοῦται," "le ikhumamisa"]],
+  5
+  [["οὐκ" "ha"]
+   ["ἀσχημονεῖ," "le etsa tse sa lokang"]
+   ["οὐ" "ha"]
+   ["ζητεῖ" "le batla"]
+   ["τὰ" "[art.]"]
+   ["ἑαυτῆς," "tsa lona"]
+   ["οὐ" "ha"]
+   ["παροξύνεται," "le halefa"]
+   ["οὐ" "ha"]
+   ["λογίζεται" "le bala"]
+   ["τὸ" "[art.]"]
+   ["κακόν," "bosulu"]],
+  6
+  [["οὐ" "ha"]
+   ["χαίρει" "e thabela"]
+   ["ἐπὶ" "ka"]
+   ["τῇ" "[art.]"]
+   ["ἀδικίᾳ," "tlokwa"]
+   ["συνχαίρει" "o thabela"]
+   ["δὲ" "empa"]
+   ["τῇ" "[art.]"]
+   ["ἀληθείᾳ·" "`nete"]],
+  7
+  [["πάντα" "tsohle"]
+   ["στέγει," "e balekela"]
+   ["πάντα" "tsohle"]
+   ["πιστεύει," "e kholoa"]
+   ["πάντα" "tsohle"]
+   ["ἐλπίζει," "e tshepa"]
+   ["πάντα" "tsohle"]
+   ["ὑπομένει." "e balekela"]],
+  8
+  [["Ἡ" "[art.]"]
+   ["ἀγάπη" "lerato"]
+   ["οὐδέποτε" "ha le pele"]
+   ["πίπτει·" "e wa"]
+   ["εἴτε" "kapa"]
+   ["δὲ" "empa"]
+   ["προφητεῖαι," "boporofeta"]
+   ["καταργηθήσονται·" "di tla felisoa"]
+   ["εἴτε" "kapa"]
+   ["γλῶσσαι," "dipuo"]
+   ["παύσονται·" "di tla ema"]
+   ["εἴτε" "kapa"]
+   ["γνῶσις," "tsebo"]
+   ["καταργηθήσεται." "e tla felisoa"]],
+  9
+  [["ἐκ" "karolong"]
+   ["μέρους" "karolo"]
+   ["γὰρ" "hobane"]
+   ["γινώσκομεν" "re tseba"]
+   ["καὶ" "mme"]
+   ["ἐκ" "karolong"]
+   ["μέρους" "karolo"]
+   ["προφητεύομεν·" "re porofeta"]],
+  10
+  [["ὅταν" "ha"]
+   ["δὲ" "empa"]
+   ["ἔλθῃ" "e tla fihla"]
+   ["τὸ" "[art.]"]
+   ["τέλειον," "se phethahetseng"]
+   ["τὸ" "[art.]"]
+   ["ἐκ" "karolong"]
+   ["μέρους" "karolo"]
+   ["καταργηθήσεται." "e tla felisoa"]],
+  11
+  [["ὅτε" "ha"]
+   ["ἤμην" "ke ne ke le"]
+   ["νήπιος," "lesea"]
+   ["ἐλάλουν" "ke ne ke bolela"]
+   ["ὡς" "jwaloka"]
+   ["νήπιος," "lesea"]
+   ["ἐφρόνουν" "ke ne ke nahana"]
+   ["ὡς" "jwaloka"]
+   ["νήπιος," "lesea"]
+   ["ἐλογιζόμην" "ke ne ke nahanela"]
+   ["ὡς" "jwaloka"]
+   ["νήπιος·" "lesea"]
+   ["ὅτε" "ha"]
+   ["γέγονα" "ke fetohile"]
+   ["ἀνήρ," "monna"]
+   ["κατήργηκα" "ke kotule"]
+   ["τὰ" "[art.]"]
+   ["τοῦ" "[art.]"]
+   ["νηπίου." "la lesea"]],
+  12
+  [["βλέπομεν" "re bona"]
+   ["γὰρ" "hobane"]
+   ["ἄρτι" "kajeno"]
+   ["δι'" "ka"]
+   ["ἐσόπτρου" "sepheo"]
+   ["ἐν" "ka"]
+   ["αἰνίγματι," "sephiring"]
+   ["τότε" "moo"]
+   ["δὲ" "empa"]
+   ["πρόσωπον" "sefahleho"]
+   ["πρὸς" "ho"]
+   ["πρόσωπον·" "sefahleho"]
+   ["ἄρτι" "kajeno"]
+   ["γινώσκω" "ke tseba"]
+   ["ἐκ" "ho tloha"]
+   ["μέρους," "karolo"]
+   ["τότε" "moo"]
+   ["δὲ" "empa"]
+   ["ἐπιγνώσομαι" "ke tla tseba ka botlalo"]
+   ["καθὼς" "jwaloka"]
+   ["καὶ" "le"]
+   ["ἐπεγνώσθην." "ke ile tseba ka botlalo"]],
+  13
+  [["νυνὶ" "bona jwale"]
+   ["δὲ" "empa"]
+   ["μένει" "e dula"]
+   ["πίστις," "tumelo"]
+   ["ἐλπίς," "tshepo"]
+   ["ἀγάπη," "lerato"]
+   ["τὰ" "[art.]"]
+   ["τρία" "tharo"]
+   ["ταῦτα·" "tsena"]
+   ["μείζων" "e kgolo"]
+   ["δὲ" "empa"]
+   ["τούτων" "tse"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη." "lerato"]]}}

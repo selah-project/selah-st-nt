@@ -1,0 +1,348 @@
+{:lang :st,
+ :book :2-corinthians,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "e4e2f9d8e5570790f2f919c59a134537e032972bd9d0feb8a853def17986f0cd"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἀρχόμεθα" "re qala"]
+   ["πάλιν" "hape"]
+   ["ἑαυτοὺς" "ronswe"]
+   ["συνιστάνειν;" "ho ikhothaletsa"]
+   ["ἢ" "kapa"]
+   ["μὴ" "a"]
+   ["χρῄζομεν" "re hlokile"]
+   ["ὥς" "jwalo ka"]
+   ["τινες" "bangwe"]
+   ["συστατικῶν" "a dikhothathiso"]
+   ["ἐπιστολῶν" "ya mangolo"]
+   ["πρὸς" "ho"]
+   ["ὑμᾶς" "lena"]
+   ["ἢ" "kapa"]
+   ["ἐξ" "ho tloha"]
+   ["ὑμῶν;" "ho lona"]],
+  2
+  [["ἡ" "[art.]"]
+   ["ἐπιστολὴ" "lereho"]
+   ["ἡμῶν" "rona"]
+   ["ὑμεῖς" "lena"]
+   ["ἐστε," "le le"]
+   ["ἐνγεγραμμένη" "e ngotsweng"]
+   ["ἐν" "ka"]
+   ["ταῖς" "[art.]"]
+   ["καρδίαις" "dipelong"]
+   ["ἡμῶν," "rona"]
+   ["γινωσκομένη" "e tsebahalang"]
+   ["καὶ" "mme"]
+   ["ἀναγινωσκομένη" "e balwang"]
+   ["ὑπὸ" "ke"]
+   ["πάντων" "botle le botlhano"]
+   ["ἀνθρώπων·" "ba batho"]],
+  3
+  [["φανερούμενοι" "ho phahamiswang"]
+   ["ὅτι" "hore"]
+   ["ἐστὲ" "le le"]
+   ["ἐπιστολὴ" "lereho"]
+   ["Χριστοῦ" "la Kreste"]
+   ["διακονηθεῖσα" "e ntshitsweng"]
+   ["ὑφ'" "ke"]
+   ["ἡμῶν," "rona"]
+   ["ἐνγεγραμμένη" "e ngotsweng"]
+   ["οὐ" "eseng"]
+   ["μέλανι" "ka dying"]
+   ["ἀλλὰ" "mme"]
+   ["πνεύματι" "ka Moya"]
+   ["θεοῦ" "wa Molimo"]
+   ["ζῶντος," "wa phelang"]
+   ["οὐκ" "eseng"]
+   ["ἐν" "ka"]
+   ["πλαξὶν" "ditafoleng"]
+   ["λιθίναις" "tsa majwe"]
+   ["ἀλλ'" "empa"]
+   ["ἐν" "ka"]
+   ["πλαξὶν" "ditafoleng"]
+   ["καρδίαις" "dipelong"]
+   ["σαρκίναις." "tsa nama"]],
+  4
+  [["πεποίθησιν" "tshepo"]
+   ["δὲ" "empa"]
+   ["τοιαύτην" "jwalo"]
+   ["ἔχομεν" "re e na le"]
+   ["διὰ" "ka"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "Kreste"]
+   ["πρὸς" "ho"]
+   ["τὸν" "[art.]"]
+   ["θεόν." "Molimo"]],
+  5
+  [["οὐχ" "eseng"]
+   ["ὅτι" "hore"]
+   ["ἀφ'" "ho tloha"]
+   ["ἑαυτῶν" "ronswe"]
+   ["ἱκανοί" "re lekane"]
+   ["ἐσμεν" "re le"]
+   ["λογίσασθαί" "ho akanya"]
+   ["τι" "letho"]
+   ["ὡς" "jwalo ha"]
+   ["ἐξ" "ho tloha"]
+   ["ἑαυτῶν," "ronswe"]
+   ["ἀλλ'" "empa"]
+   ["ἡ" "[art.]"]
+   ["ἱκανότης" "ho lekana"]
+   ["ἡμῶν" "rona"]
+   ["ἐκ" "ho tloha"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ," "Molimo"]],
+  6
+  [["ὃς" "yena"]
+   ["καὶ" "hape"]
+   ["ἱκάνωσεν" "o ile a re nehelana matla"]
+   ["ἡμᾶς" "rona"]
+   ["διακόνους" "batsamaisi"]
+   ["καινῆς" "ya selekaneng se secha"]
+   ["διαθήκης," "sa selekane"]
+   ["οὐ" "eseng"]
+   ["γράμματος" "ya mongolo"]
+   ["ἀλλὰ" "mme"]
+   ["πνεύματος·" "wa Moya"]
+   ["τὸ" "[art.]"]
+   ["γὰρ" "hobane"]
+   ["γράμμα" "mongolo"]
+   ["ἀποκτέννει," "o bolaya"]
+   ["τὸ" "[art.]"]
+   ["δὲ" "empa"]
+   ["πνεῦμα" "Moya"]
+   ["ζῳοποιεῖ." "o phetsa"]],
+  7
+  [["εἰ" "ha"]
+   ["δὲ" "empa"]
+   ["ἡ" "[art.]"]
+   ["διακονία" "tšebeletso"]
+   ["τοῦ" "[art.]"]
+   ["θανάτου" "lefu"]
+   ["ἐν" "ka"]
+   ["γράμμασιν" "dimongolong"]
+   ["ἐντετυπωμένη" "e hatisitsweng"]
+   ["λίθοις" "majweng"]
+   ["ἐγενήθη" "e ile ya hlaha"]
+   ["ἐν" "ka"]
+   ["δόξῃ," "kgodisong"]
+   ["ὥστε" "jwale hore"]
+   ["μὴ" "sa"]
+   ["δύνασθαι" "ho kgona"]
+   ["ἀτενίσαι" "ho sheba ka tlhoafalo"]
+   ["τοὺς" "[art.]"]
+   ["υἱοὺς" "bana"]
+   ["Ἰσραὴλ" "Yisraele"]
+   ["εἰς" "ho"]
+   ["τὸ" "[art.]"]
+   ["πρόσωπον" "sefahleho"]
+   ["Μωϋσέως" "Moshe"]
+   ["διὰ" "ka"]
+   ["τὴν" "[art.]"]
+   ["δόξαν" "kgodiso"]
+   ["τοῦ" "[art.]"]
+   ["προσώπου" "sefahleho"]
+   ["αὐτοῦ" "hae"]
+   ["τὴν" "[art.]"]
+   ["καταργουμένην," "e fediswang"]],
+  8
+  [["πῶς" "joang"]
+   ["οὐχὶ" "a joalo"]
+   ["μᾶλλον" "ho feta"]
+   ["ἡ" "[art.]"]
+   ["διακονία" "tšebeletso"]
+   ["τοῦ" "[art.]"]
+   ["πνεύματος" "Moya"]
+   ["ἔσται" "e tla ba"]
+   ["ἐν" "ka"]
+   ["δόξῃ;" "kgodisong"]],
+  9
+  [["εἰ" "ha"]
+   ["γὰρ" "hobane"]
+   ["τῇ" "[art.]"]
+   ["διακονίᾳ" "tšebeletso"]
+   ["τῆς" "[art.]"]
+   ["κατακρίσεως" "ya kahlolo e mpe"]
+   ["δόξα," "kgodiso"]
+   ["πολλῷ" "haholo"]
+   ["μᾶλλον" "ho feta"]
+   ["περισσεύει" "e feta tekanyo"]
+   ["ἡ" "[art.]"]
+   ["διακονία" "tšebeletso"]
+   ["τῆς" "[art.]"]
+   ["δικαιοσύνης" "ya toka"]
+   ["δόξῃ." "kgodisong"]],
+  10
+  [["καὶ" "mme"]
+   ["γὰρ" "hobane"]
+   ["οὐ" "ha"]
+   ["δεδόξασται" "ha e a kgodiswa"]
+   ["τὸ" "[art.]"]
+   ["δεδοξασμένον" "seo se kgodisitsweng"]
+   ["ἐν" "ka"]
+   ["τούτῳ" "se"]
+   ["τῷ" "[art.]"]
+   ["μέρει" "karolong"]
+   ["εἵνεκεν" "ka baka la"]
+   ["τῆς" "[art.]"]
+   ["ὑπερβαλλούσης" "e feteletseng"]
+   ["δόξης." "ya kgodiso"]],
+  11
+  [["εἰ" "ha"]
+   ["γὰρ" "hobane"]
+   ["τὸ" "[art.]"]
+   ["καταργούμενον" "se feliswang"]
+   ["διὰ" "ka"]
+   ["δόξης," "ya kgodiso"]
+   ["πολλῷ" "haholo"]
+   ["μᾶλλον" "ho feta"]
+   ["τὸ" "[art.]"]
+   ["μένον" "se dulang"]
+   ["ἐν" "ka"]
+   ["δόξῃ." "kgodisong"]],
+  12
+  [["Ἔχοντες" "Re na le"]
+   ["οὖν" "ka hona"]
+   ["τοιαύτην" "ya tšoanang le eona"]
+   ["ἐλπίδα" "tshepo"]
+   ["πολλῇ" "e kgolo"]
+   ["παρρησίᾳ" "boitšoare bo botle"]
+   ["χρώμεθα," "re sebedisa"]],
+  13
+  [["καὶ" "mme"]
+   ["οὐ" "ha"]
+   ["καθάπερ" "tsamaiso e tšoanang le eo"]
+   ["Μωϋσῆς" "Moshe"]
+   ["ἐτίθει" "o ne a bea"]
+   ["κάλυμμα" "sefifi"]
+   ["ἐπὶ" "hodima"]
+   ["τὸ" "[art.]"]
+   ["πρόσωπον" "sefahleho"]
+   ["ἑαυτοῦ," "sa hae"]
+   ["πρὸς" "hore"]
+   ["τὸ" "[art.]"]
+   ["μὴ" "hore"]
+   ["ἀτενίσαι" "ba ke ke ba shebella"]
+   ["τοὺς" "[art.]"]
+   ["υἱοὺς" "bana"]
+   ["Ἰσραὴλ" "ba Yisraele"]
+   ["εἰς" "hore"]
+   ["τὸ" "[art.]"]
+   ["τέλος" "qetello"]
+   ["τοῦ" "[art.]"]
+   ["καταργουμένου." "e neng e feliswa"]],
+  14
+  [["ἀλλὰ" "empa"]
+   ["ἐπωρώθη" "di ile tsa thatafala"]
+   ["τὰ" "[art.]"]
+   ["νοήματα" "mekhalo"]
+   ["αὐτῶν." "ea bona"]
+   ["ἄχρι" "ho fihlela"]
+   ["γὰρ" "hobane"]
+   ["τῆς" "[art.]"]
+   ["σήμερον" "kajeno"]
+   ["ἡμέρας" "letsatsi"]
+   ["τὸ" "[art.]"]
+   ["αὐτὸ" "eona"]
+   ["κάλυμμα" "sefifi"]
+   ["ἐπὶ" "hodima"]
+   ["τῇ" "[art.]"]
+   ["ἀναγνώσει" "bopaki"]
+   ["τῆς" "[art.]"]
+   ["παλαιᾶς" "ya khale"]
+   ["διαθήκης" "selekaneng"]
+   ["μένει" "se dula"]
+   ["μὴ" "ho sa"]
+   ["ἀνακαλυπτόμενον," "ho phahamiswang"]
+   ["ὅτι" "hobane"]
+   ["ἐν" "ka"]
+   ["Χριστῷ" "Kreste"]
+   ["καταργεῖται·" "se feliswa"]],
+  15
+  [["ἀλλ'" "empa"]
+   ["ἕως" "ho fihlela"]
+   ["σήμερον" "kajeno"]
+   ["ἡνίκα" "mohla"]
+   ["ἂν" "kara"]
+   ["ἀναγινώσκηται" "ha ho bala"]
+   ["Μωϋσῆς" "Moshe"]
+   ["κάλυμμα" "sefifi"]
+   ["ἐπὶ" "hodima"]
+   ["τὴν" "[art.]"]
+   ["καρδίαν" "pelo"]
+   ["αὐτῶν" "ya bona"]
+   ["κεῖται·" "bo eme"]],
+  16
+  [["ἡνίκα" "mohla"]
+   ["δὲ" "empa"]
+   ["ἐὰν" "haeba"]
+   ["ἐπιστρέψῃ" "a kgutlela"]
+   ["πρὸς" "ho"]
+   ["κύριον," "Morena"]
+   ["περιαιρεῖται" "sefifi se tloswa"]
+   ["τὸ" "[art.]"]
+   ["κάλυμμα." "sefifi"]],
+  17
+  [["ὁ" "[art.]"]
+   ["δὲ" "empa"]
+   ["κύριος" "Morena"]
+   ["τὸ" "[art.]"]
+   ["πνεῦμά" "Moya"]
+   ["ἐστιν·" "ke"]
+   ["οὗ" "moo"]
+   ["δὲ" "moo"]
+   ["τὸ" "[art.]"]
+   ["πνεῦμα" "Moya"]
+   ["κυρίου," "wa Morena"]
+   ["ἐλευθερία." "ho ikemela ha hae"]],
+  18
+  [["ἡμεῖς" "rena"]
+   ["δὲ" "empa"]
+   ["πάντες" "bohle"]
+   ["ἀνακεκαλυμμένῳ" "e sa kenngoa sefifi ho sona"]
+   ["προσώπῳ" "sefahlelong"]
+   ["τὴν" "[art.]"]
+   ["δόξαν" "kgodiso"]
+   ["κυρίου" "ya Morena"]
+   ["κατοπτριζόμενοι" "re ipona ka eona"]
+   ["τὴν" "[art.]"]
+   ["αὐτὴν" "e tshwanang le eona"]
+   ["εἰκόνα" "setshwantsho"]
+   ["μεταμορφούμεθα" "re fetoha"]
+   ["ἀπὸ" "ho tloha"]
+   ["δόξης" "kgodisong"]
+   ["εἰς" "hoka"]
+   ["δόξαν," "kgodiso"]
+   ["καθάπερ" "tselistela joalo ka"]
+   ["ἀπὸ" "ho tloha"]
+   ["κυρίου" "ya Morena"]
+   ["πνεύματος." "Moya"]]}}
